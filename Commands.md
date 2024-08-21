@@ -23,12 +23,12 @@ public final class MyPlugin extends JavaPlugin {
                         context.sender().sendMessage("Usage: /cool <arg>");
                     }
                     switch (context.arg(0)) {
-                        case "limit" -> context.sender().sendMessage("The limit of coolness is 10!");
+                        case "limit" -> context.player().sendMessage("The limit of coolness is 10!");
                         case "current" ->
-                                context.sender().sendMessage("Your coolness is " + new Coolness((Player) context.sender()).get());
-                        case "add" -> new Coolness((Player) context.sender()).add(1);
-                        case "remove" -> new Coolness((Player) context.sender()).remove(1);
-                        default -> context.sender().sendMessage("Usage: /cool <arg>");
+                                context.player().sendMessage("Your coolness is " + new Coolness(context.player()).get());
+                        case "add" -> new Coolness(context.player()).add(1);
+                        case "remove" -> new Coolness(context.player()).remove(1);
+                        default -> context.player().sendMessage("Usage: /cool <arg>");
                     }
                 })
                 .complete(context -> {
