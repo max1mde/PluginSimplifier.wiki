@@ -19,6 +19,6 @@ public final class MyPlugin extends JavaPlugin {
 }
 ```
 Now, to obtain that instance, you can do
-```
+```java
 JavaPlugin plugin = PluginHolder.get(); // gets the javaplugin instance
 ```
