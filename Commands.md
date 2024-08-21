@@ -160,5 +160,6 @@ public class TeleportCommand implements SimplifierCommand, SimplifierComplete {
 }
 ```
 Now, To register the command itself, go to your onEnable, and type "TeleportCommand.register();', and that's it!
+
 Note:
 - The "register" void is optimal to have, you can do the same in any method/class.
