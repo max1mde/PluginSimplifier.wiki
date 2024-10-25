@@ -84,12 +84,12 @@ public final class MyPlugin extends JavaPlugin {
                     if (context.args().length < 1) {
                         throw new CommandExecutionException("Usage: /flags <flag>");
                     }
-                    if (context.hasFlag("cool")) { // if the command is "/flags -cool", the flag can be anywhere in the args
+                    if (context.hasFlag("-cool")) { // if the command is "/flags -cool", the flag can be anywhere in the args
                         context.sender().sendMessage("Cool!");
                     } else {
                         context.sender().sendMessage("Not cool!");
                     }
-                    if (context.hasFlag("bad")) {
+                    if (context.hasFlag("-bad")) {
                         throw new CommandExecutionException("Bad!"); // sends that message to the sender
                     }
                 })
